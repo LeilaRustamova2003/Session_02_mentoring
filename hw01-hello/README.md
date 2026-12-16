@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 PS C:\Users\Radi-PC\OneDrive\Desktop\hw01-hello> node hello.js   
 Hello!
 My name is Leyla.
