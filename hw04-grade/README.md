@@ -22,7 +22,11 @@ PS C:\Users\Radi-PC\OneDrive\Desktop\Session_02_mentoring\hw04-grade> node grade
 შეფასება: A
 სტატუსი: passed
 შეტყობინება: შესანიშნავი შედეგია!
-
+PS C:\Users\Radi-PC\OneDrive\Desktop\Session_02_mentoring\hw04-grade> node grade.js
+ქულა: 100
+შეფასება: A
+სტატუსი: passed
+შეტყობინება: შესანიშნავი შედეგია!
 
 
 
